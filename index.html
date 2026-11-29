@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mesh Web</title>
+    <link rel="stylesheet" href="resources/colors.css">
+    <style>
+        body {
+            font-family: system-ui;
+            color: var(--text);
+            background-color: var(--background);
+            margin: 0;
+        }
+        a {
+            text-decoration: none;
+            color: var(--text);
+            cursor: pointer;
+        }
+        .main {
+            width: 100%;
+            padding: 0 8%;
+            box-sizing: border-box;
+            height: min(700px, 80vh);
+
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+
+            background-image:
+                linear-gradient(
+                    to right,
+                    var(--blue) 0%,
+                    var(--blue) 20%,
+                    rgba(37, 86, 129, 0.9) 35%,
+                    transparent 75%
+                ),
+                url("resources/background.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center top;
+        }
+        .topMain {
+            height: 64px;
+            padding: 0 8%;
+            box-sizing: border-box;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .topMainLeft {
+            position: relative;
+            font-size: 19px;
+            font-weight: 600;
+
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .topMainRight {
+            position: relative;
+            font-size: 15px;
+            gap: 28px;
+
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .topRightItems {
+            margin-left: 16px;
+        }
+        .topIcon {
+            width: 28px;
+            height: 28px;
+            display: block;
+
+        }
+        .header {
+            font-size: 64px;
+            margin: 0;
+        }
+        .subtitle {
+            font-size: 28px;
+            margin-top: 4px;
+        }
+        .downloadButton {
+            border-radius: 4px;
+            background-color: var(--button);
+            border: none;
+            width: 128px;
+            height: 48px;
+
+            font-size: 17px;
+            color: var(--text);
+            font-family: system-ui;
+
+            cursor: pointer;
+        }
+
+        .infoSection {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 48px;
+
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 120px 8%;
+            box-sizing: border-box;
+        }
+        .infoText h2 {
+            font-size: 42px;
+            line-height: 1.2;
+            margin: 0 0 24px;
+        }
+        .infoText p {
+            font-size: 19px;
+            line-height: 1.7;
+            opacity: 0.85;
+            max-width: 480px;
+        }
+        .infoVisual {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        footer {
+            padding: 32px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /*border-top: 1px solid rgba(255, 255, 255, 0.1);*/
+            background-color: #010f20;
+            font-size: 14px;
+        }
+        footer div {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="topMain">
+        <div class="topMainLeft">
+            <img src="resources/icon.png" class="topIcon">
+            <a>Mesh Web</a>
+        </div>
+        <div class="topMainRight">
+            <a class="topRightItems" id="docsLink">Docs</a>
+            <a class="topRightItems" href="https://github.com/7xy95/MeshWeb">Github</a>
+            <a class="topRightItems" href="https://github.com/7xy95/MeshWeb/releases">Download</a>
+        </div>
+    </div>
+    <div class="main">
+        <p class="header">Mesh Web</p>
+        <p class="subtitle">A decentralised domain name system</p>
+        <button class="downloadButton" onclick="window.location.href =
+            'https://github.com/7xy95/MeshWeb/releases'">Download</button>
+    </div>
+    <section class="infoSection">
+        <div class="infoText">
+            <h2>A new way to reach the web</h2>
+            <p>
+                Mesh Web lets anyone register and visit .mesh domains without
+                relying on a central authority. Domain information is shared
+                across a decentralised network, which allows domains to be resolved.
+                Once a domain is registered, the endpoint can be changed without re-registration.
+            </p>
+        </div>
+        <img class="infoVisual" src="resources/resolution.svg">
+    </section>
+    <footer>
+        <span>Mesh Web</span>
+        <div>
+            <a id="docsLink2">Docs</a>
+            <a href="https://github.com/7xy95/MeshWeb">GitHub</a>
+            <a href="https://github.com/7xy95/MeshWeb/releases">Download</a>
+            <a href="https://github.com/7xy95/MeshWeb-CLI">Mesh Web CLI</a>
+            <p>7xy.dev@gmail.com</p>
+        </div>
+    </footer>
+</body>
+<script>
+    let isMesh = navigator.userAgent.includes("meshWeb/")
+    let link = isMesh ? "https://docs.mesh" : "https://meshcoin.org/webDocs"
+    document.getElementById("docsLink").href = link
+    document.getElementById("docsLink2").href = link
+</script>
+</html>
