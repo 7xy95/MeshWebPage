@@ -4,7 +4,14 @@
     <meta charset="UTF-8">
     <title>Mesh Web</title>
     <link rel="stylesheet" href="resources/colors.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mesh Web is a decentralised DNS, providing an easy
+    way to register and resolve .mesh domains.">
     <style>
+        html {
+            background-color: var(--dark);
+            overscroll-behavior-y: none;
+        }
         body {
             font-family: system-ui;
             color: var(--text);
@@ -131,7 +138,7 @@
             justify-content: space-between;
             align-items: center;
             /*border-top: 1px solid rgba(255, 255, 255, 0.1);*/
-            background-color: #010f20;
+            background-color: var(--dark);
             font-size: 14px;
         }
         footer div {
@@ -141,6 +148,35 @@
         }
         footer p {
             margin: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .infoSection {
+                grid-template-columns: 1fr;
+                gap: 32px;
+                padding: 64px 8%;
+            }
+            .infoText h2 {
+                font-size: 32px;
+            }
+            .infoText p {
+                font-size: 17px;
+            }
+            .infoVisual {
+                width: 100%;
+                max-width: 500px;
+                margin: 0 auto;
+            }
+
+            footer {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 24px;
+            }
+            footer div {
+                flex-wrap: wrap;
+                gap: 12px 24px;
+            }
         }
     </style>
 </head>
@@ -187,7 +223,7 @@
 </body>
 <script>
     let isMesh = navigator.userAgent.includes("meshWeb/")
-    let link = isMesh ? "https://docs.mesh" : "https://meshcoin.org/webDocs"
+    let link = isMesh ? "https://docs.mesh" : "/docs"
     document.getElementById("docsLink").href = link
     document.getElementById("docsLink2").href = link
 </script>
