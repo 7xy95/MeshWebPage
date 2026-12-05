@@ -1,0 +1,40 @@
+[
+  {
+    "request": {
+      "domain": [
+        "example.mesh",
+        "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAuvG5Cs3b2L4mx5CXoZfcjxeenhoctyA7fCSkKjzFP9g=\n-----END PUBLIC KEY-----\n",
+        "4631179506",
+        "https://example.net",
+        "3",
+        "bbc6a3338989e9cb37e08deb6f13aade34c27fe8bc4d2373b0ccc1afc7a367914b6773af21769c71b81ef7b36939631492cd41a654059af10ad578a13dcd020b"
+      ]
+    },
+    "expected": {
+      "valid": true,
+      "powHash": "00000000000fa53eb932c210ba065a4dddb5cbd2483a6169d0ccc2b9a8fd765e",
+      "difficulty": 44.03232521582322,
+      "hash": "282cf1568fc21c926f70816e55101c1265aa42fb8a6c50ae9398dd86f8d41613",
+      "optimisedHash": "353356c98c65ec7e341cb24cd924417656deec6e8122ac5025bfb4ed24e6cf30"
+    }
+  },
+  {
+    "request": {
+      "domain": [
+        "docs.mesh",
+        "uvG5Cs3b2L4mx5CXoZfcjxeenhoctyA7fCSkKjzFP9g",
+        "8073173446820132785",
+        "https://meshweb.org/docs",
+        "7",
+        "mCiAV0HSogx4M_JBRkmbhhFAyzFm2h21t-l-5gOrxF5u7farP7yNq6w31O4xLUEltJCXTfFCl3cYfXsg7_ojDw"
+      ]
+    },
+    "expected": {
+      "valid": true,
+      "powHash": "0000000000003138c85be92e41015437d655e4b1bb959865abe04ce532d5f67f",
+      "difficulty": 50.3787742761111,
+      "hash": "f59cc60796663b89abf6e46320a4c2bca6fed3f88a25c4fdbf0947e936a37c5b",
+      "optimisedHash": "121a0c6b6985044cbc59c287175fd30d22a474d16f619be18b12440334e90c3b"
+    }
+  }
+]
